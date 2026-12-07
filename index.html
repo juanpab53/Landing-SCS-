@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Consult | Software Consulting</title>
+
+    <!-- Google Fonts: Manrope + Inter + Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container navbar">
+            <a href="#hero" class="brand" aria-label="SCS Home">SCS</a>
+
+            <nav aria-label="Principal navigation" class="navigation">
+                <!-- Desktop navigation -->
+                <div class="desktop-menu">
+                    <ul>
+                        <li><a href="#hero" class="nav-link active" aria-current="page">Home</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#process" class="nav-link">Process</a></li>
+                        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                        <li>
+                            <a href="#contact" class="nav-link">
+                                Contact <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#talk" class="nav-link">
+                                Let's Talk <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline">
+                                GitHub <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile navigation -->
+                <details class="mobile-menu">
+                    <summary aria-label="Open navigation menu">
+                        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                    </summary>
+                    <ul class="mobile-navigation">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li>
+                            <a href="#contact">
+                                Contact <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#talk">
+                                Let's Talk <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">
+                                GitHub <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 id="hero-title">
+                        Professional <span class="text-accent">consulting</span> for your app &amp; software.
+                    </h1>
+                    <p>
+                        We turn complex challenges into seamless digital experiences through smart technology,
+                        thoughtful strategy, and innovative software solutions.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#talk" class="btn btn-primary">Let's Talk</a>
+                        <a href="#portfolio" class="btn-link">See case studies</a>
+                    </div>
+                </div>
+
+                <!-- Hero Image (Con bordes asimétricos redondeados en CSS) -->
+                <figure class="hero-image">
+                    <img src="assets/hero.png" alt="Software consultant reviewing application architecture on a laptop">
+                </figure>
+            </div>
+        </section>
+
+        <section class="clients-section" aria-labelledby="clients-title">
+            <div class="container">
+                <h2 id="clients-title" class="clients-subtitle">Join from the first best companies out there</h2>
+
+                <div class="logos-marquee" aria-label="Client companies">
+                    <div class="logos-track">
+                        <!-- Grupo 1 -->
+                        <ul class="logos-group">
+                            <li class="client-logo">
+                                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                                <span>LOGOIPSUM</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-cube" aria-hidden="true"></i>
+                                <span>Logoipsum</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-hexagon-nodes" aria-hidden="true"></i>
+                                <span>Logoipsum</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                                <span>LOGOIPSUM</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+                                <span>Logoipsum</span>
+                            </li>
+                        </ul>
+
+                        <!-- Grupo 2 (duplicado para bucle infinito sin cortes) -->
+                        <ul class="logos-group" aria-hidden="true">
+                            <li class="client-logo">
+                                <i class="fa-solid fa-layer-group"></i>
+                                <span>LOGOIPSUM</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-cube"></i>
+                                <span>Logoipsum</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-hexagon-nodes"></i>
+                                <span>Logoipsum</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>LOGOIPSUM</span>
+                            </li>
+                            <li class="client-logo">
+                                <i class="fa-solid fa-circle-half-stroke"></i>
+                                <span>Logoipsum</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section" aria-labelledby="services-title">
+            <div class="container services-layout">
+                <!-- Columna izquierda -->
+                <div class="services-intro">
+                    <h2 id="services-title">
+                        Things I do for you that simply make your <span class="text-accent">software better.</span>
+                    </h2>
+                    <p>
+                        Viverra elementum semper nisi. Maecenas ullamcorper, dui et feugiat, eros pede.
+                    </p>
+                    <a href="#contact" class="btn btn-outline">See all services</a>
+                </div>
+
+                <!-- Columna derecha (Grid 2x2) -->
+                <div class="services-grid">
+                    <!-- Card 1 (Destacada en azul celeste) -->
+                    <article class="service-card card-featured">
+                        <div class="service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>General code</h3>
+                        <p>
+                            Mauris sollicitudin fermentum libero. Vivamus aliquet elit ac nisl. In hac habitasse platea
+                            dictumst.
+                        </p>
+                        <a href="#contact" class="card-link">
+                            Read more about General code <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-circles-overlap"></i>
+                        </div>
+                        <h3>Code systems</h3>
+                        <p>
+                            Mauris sollicitudin fermentum libero. Vivamus aliquet elit ac nisl. In hac habitasse platea
+                            dictumst.
+                        </p>
+                        <a href="#contact" class="card-link">
+                            Read more about Code systems <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h3>DevOps</h3>
+                        <p>
+                            Mauris sollicitudin fermentum libero. Vivamus aliquet elit ac nisl. In hac habitasse platea
+                            dictumst.
+                        </p>
+                        <a href="#contact" class="card-link">
+                            Read more about DevOps <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-gear"></i>
+                        </div>
+                        <h3>Agile consulting</h3>
+                        <p>
+                            Mauris sollicitudin fermentum libero. Vivamus aliquet elit ac nisl. In hac habitasse platea
+                            dictumst.
+                        </p>
+                        <a href="#contact" class="card-link">
+                            Read more about Agile consulting <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="process-section" aria-labelledby="process-title">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2 id="process-title">Proven process for success</h2>
+                    <p>We help you on every step of the journey</p>
+                </header>
+
+                <ul class="process-steps">
+                    <li class="step-item">
+                        <span class="step-number" aria-hidden="true">01</span>
+                        <div class="step-divider" aria-hidden="true"><span class="step-dot"></span></div>
+                        <h3>Contact me</h3>
+                        <p>Donec sodales sagittis magna. Cras dapibus. Praesent sit ligula non mi varius sagittis.</p>
+                    </li>
+
+                    <li class="step-item">
+                        <span class="step-number" aria-hidden="true">02</span>
+                        <div class="step-divider" aria-hidden="true"><span class="step-dot"></span></div>
+                        <h3>Research</h3>
+                        <p>Donec sodales sagittis magna. Cras dapibus. Praesent sit ligula non mi varius sagittis.</p>
+                    </li>
+
+                    <li class="step-item">
+                        <span class="step-number" aria-hidden="true">03</span>
+                        <div class="step-divider" aria-hidden="true"><span class="step-dot"></span></div>
+                        <h3>Work</h3>
+                        <p>Donec sodales sagittis magna. Cras dapibus. Praesent sit ligula non mi varius sagittis.</p>
+                    </li>
+
+                    <li class="step-item">
+                        <span class="step-number" aria-hidden="true">04</span>
+                        <div class="step-divider" aria-hidden="true"><span class="step-dot"></span></div>
+                        <h3>Test &amp; results</h3>
+                        <p>Donec sodales sagittis magna. Cras dapibus. Praesent sit ligula non mi varius sagittis.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section" aria-labelledby="portfolio-title">
+            <div class="container">
+                <div class="portfolio-header">
+                    <h2 id="portfolio-title">Don't just take my word for it</h2>
+                    <div class="carousel-controls" role="group" aria-label="Carousel navigation">
+                        <a href="#slide-1" class="carousel-btn" aria-label="Go to first slide">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#slide-4" class="carousel-btn" aria-label="Go to next slide">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pista deslizable del carrusel -->
+                <div class="portfolio-carousel" role="region" aria-roledescription="carousel"
+                    aria-label="Case studies and testimonials carousel">
+                    <div id="portfolio-track" class="portfolio-track">
+                        <article id="slide-1" class="portfolio-card">
+                            <img src="assets/fintech.png" alt="Dashboard interface for a FinTech cloud application">
+                            <div class="portfolio-card-overlay">
+                                <span class="portfolio-tag">FinTech App</span>
+                                <h3>Cloud Architecture &amp; API Scaling</h3>
+                            </div>
+                        </article>
+
+                        <article id="slide-2" class="portfolio-card">
+                            <img src="assets/saas.png" alt="Component library and interface of a SaaS platform">
+                            <div class="portfolio-card-overlay">
+                                <span class="portfolio-tag">SaaS Platform</span>
+                                <h3>Design System &amp; Frontend Refactor</h3>
+                            </div>
+                        </article>
+
+                        <article id="slide-3" class="portfolio-card">
+                            <img src="assets/devops.png" alt="Automated CI/CD deployment pipeline stages">
+                            <div class="portfolio-card-overlay">
+                                <span class="portfolio-tag">DevOps &amp; CI/CD</span>
+                                <h3>Automated Deployment Pipeline</h3>
+                            </div>
+                        </article>
+
+                        <article id="slide-4" class="portfolio-card">
+                            <img src="assets/mobile-consulting.png" alt="Mobile application performance metrics screen">
+                            <div class="portfolio-card-overlay">
+                                <span class="portfolio-tag">Mobile Consulting</span>
+                                <h3>Cross-Platform Performance Audit</h3>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="cta-section" aria-labelledby="cta-title">
+            <div id="talk" class="container cta-box">
+                <h2 id="cta-title">Ready to build something great?</h2>
+                <p>Let's discuss your project architecture, timeline, and goals.</p>
+                <a href="mailto:contact@scs-studio.com" class="btn btn-primary">
+                    Start a conversation <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <p><strong>SCS</strong> - Software Consulting Studio.</p>
+                <p><small>&copy; <time datetime="2026">2026</time> SCS. All rights reserved.</small></p>
+            </div>
+
+            <nav aria-label="Footer menu" class="footer-menu">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li>
+                        <a href="#contact">
+                            Contact <span aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#talk">
+                            Let's Talk <span aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">
+                            GitHub <span class="sr-only">(opens in a new tab)</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <a href="#hero" class="back-to-top">Back to Top</a>
+        </div>
+    </footer>
+</body>
+
+</html>
